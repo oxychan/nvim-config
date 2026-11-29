@@ -1,0 +1,6 @@
+VITE_APP_VERSION=
+VITE_MODE=development
+# VITE_MODE=production
+VITE_API_DEV=
+VITE_API_PROD=
+
