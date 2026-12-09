@@ -16,6 +16,14 @@ return {
   {
     "sindrets/diffview.nvim",
     cmd = { "DiffviewOpen", "DiffviewClose", "DiffviewFileHistory" },
+    opts = {
+      keymaps = {
+        file_panel = {
+          { "n", "cc", "<Cmd>Git commit <bar> wincmd J<CR>", { desc = "Commit staged" } },
+          { "n", "ca", "<Cmd>Git commit --amend <bar> wincmd J<CR>", { desc = "Amend last commit" } },
+        },
+      },
+    },
     keys = {
       {
         "<leader>gg",
@@ -26,5 +34,9 @@ return {
       },
       { "<leader>gG", "<cmd>DiffviewFileHistory %<cr>", desc = "Diffview File History" },
     },
+  },
+  {
+    "tpope/vim-fugitive",
+    cmd = { "Git", "G" },
   },
 }
